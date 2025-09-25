@@ -1,0 +1,290 @@
+*{
+margin: 0;
+padding: 0;
+}
+.main{
+    width: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.5) 50%, rgba(0,0,0,0.5) 50%), url(interiors.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    background-repeat: no-repeat;
+}
+.navbar{
+    width: 1200px;
+    height: 75px;
+    margin: auto;
+}
+.icon{
+    width: 200px;
+    float: left;
+    height: 70px;
+}
+.logo{
+    color: brown;
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 20px;
+    float: left;
+    padding-top: 10px;
+}
+.menu{
+    width: 400px;
+    float: left;
+    height: 70px;
+}
+ul{
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ul li{
+    list-style: none;
+    margin-left: 62px;
+    margin-top: 27px;
+    font-size: 14px;
+}
+ul li a {
+    text-decoration: none;
+    color: white;
+    font-family: Arial;
+    font-weight: bold;
+    transition: 0.4s;
+}
+ul li a:hover{
+    color: brown;
+}
+.search {
+    width: 300px;
+    margin: 0 auto;          /* centers horizontally */
+    display: flex;           
+    justify-content: center; 
+}
+.srch {
+    font-family: 'Times New Roman';
+    width: 150px;
+    height: 40px;
+    background: transparent;
+    border: 1px solid white;
+    padding: 0 10px;   /* only left/right padding */
+    text-align: left;  /* keep text starting from left */
+    margin-right: 13px;
+    border-right: none;
+    font-size: 16px;
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px;
+}
+.btn{
+    width: 150px;
+    height: 40px;
+    background:brown;
+    border: 2px solid brown;
+    margin-top: 13px;
+    color: white;
+    font-size: 15px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+.btn{
+    outline: none;
+}
+.srch:focus{
+    outline:none
+}
+
+.hero-section {
+    display: flex;
+    justify-content: space-between; /* text left, search (if any) right */
+    align-items: flex-start;
+    width: 1200px;                  /* container width */
+    margin: auto;                    /* centers the section */
+    padding: 40px;
+    box-sizing: border-box;
+    color: white;
+    position: relative;
+    height: auto;
+}
+
+/* Hero text */
+.hero-text {
+    max-width: 60%;                  /* text takes up max 60% */
+    margin-right: 20px;              /* spacing from search or right edge */
+    padding: 20px 0 25px 0;
+    font-family: Arial, sans-serif;
+    letter-spacing: 1.2px;
+    line-height: 30px;
+}
+
+/* Optional: if you have a search container inside hero-section */
+.search-container {
+    display: flex;
+    align-items: center;
+    min-width: 300px; /* ensures search bar isn’t hidden */
+}
+.hero-section h1 {
+    font-family: 'Times New Roman', serif;
+    font-size: 50px;
+    padding-left: 20px;
+    margin-bottom: 20px;   /* adds space below heading */
+    line-height: 1.2;      /* prevents line overlap */
+}
+
+.hero-text p {
+    padding-left: 20px;
+    margin-bottom: 15px;   /* space between paragraphs */
+    font-size: 16px;
+    line-height: 1.6;      /* improves readability */
+}
+.cn {
+    display: inline-block;       /* makes the <a> behave like a button */
+    width: 160px;
+    height: 60px;
+    background: brown;
+    color: white;
+    border: none;
+    text-align: center;
+    line-height: 40px;           /* vertically centers text */
+    text-decoration: none;        /* removes underline */
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.cn:hover {
+    background:#a0522d;          /* darker brown on hover */
+}
+
+.form {
+    width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #333; /* Website background */
+    border-radius: 10px;
+    color: white;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    
+}
+
+/* Inputs */
+.form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #555;
+    background-color: #444; /* Dark input background */
+    color: white;
+    font-size: 16px;
+}
+
+/* Button */
+.btn {
+    width: 100%;
+    padding: 10px;
+    background-color: brown !important; /* Website color */
+    color: white !important;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    text-align: center;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #a0522d !important; /* Slightly darker on hover */
+}
+body {
+    background-color: #222}
+    
+.form{
+    width: 400px;
+    height: 450px;
+    background: linear-gradient(to top,rgba(0,0,0,0.8)50%,rgba(0,0,0,0.8)50%);
+    top: 20px;
+    left: 870px;
+    border-radius: 10px;
+    padding: 25px;
+}
+.form h2{
+    width: 220px;
+    font-family: sans-serif;
+    text-align: center;
+    color: brown;
+    font-size: 22px;
+    border-radius: 10px;
+    margin: 2px;
+    padding: 8px;
+}
+.form input{
+    width: 240px;
+    height: 5px;
+    background: transparent;
+    border-bottom: 1px solid brown;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    color: white;
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-top: 10px;
+}
+.form input:focus{
+    outline: none;
+}
+::placeholder{
+    color: beige;
+    font-family: Arial;
+}
+.btn{
+    width: 240px;
+    height: 40px;
+    background: brown;
+    border: none;
+    margin-top: 30px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: beige;
+    transition: 3secs;
+}
+.btn:hover{
+    background: white;
+    color: brown;
+}
+.btn a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+.form.link{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    padding-top: 20px;
+    text-align: center;
+}
+.form.link a{
+    text-decoration: none;
+    color: brown;
+}
+.liw{
+    padding-top: 5px;
+    padding-bottom: 5px;
+    text-align: center;
+}
+.social-icons a{
+    text-decoration: none;
+    color: beige;
+}
+.social-icons ion-icon{
+color: beige;
+font-size: 30px;
+padding-left: 14px;
+padding-top: 5px;
+transition: 3secs;
+}
+.social-icons ion-icon:hover{
+    color: brown;
+}
